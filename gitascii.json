@@ -6,7 +6,7 @@
       "name": "Codeweb-showcase-cards Widget",
       "position": {
         "x": 0,
-        "y": 276
+        "y": 376
       },
       "size": {
         "width": 800,
@@ -24,7 +24,7 @@
       "name": "Premium-ascii-dev-score Widget",
       "position": {
         "x": 0,
-        "y": 527
+        "y": 612
       },
       "size": {
         "width": 400,
@@ -47,8 +47,8 @@
       "widgetId": "premium-ascii-insights",
       "name": "Premium-ascii-insights Widget",
       "position": {
-        "x": 368,
-        "y": 527
+        "x": 376,
+        "y": 612
       },
       "size": {
         "width": 400,
@@ -72,7 +72,7 @@
       "name": "Contribution-snake Widget",
       "position": {
         "x": 0,
-        "y": 801
+        "y": 878
       },
       "size": {
         "width": 800,
@@ -84,70 +84,64 @@
       "zIndex": 5
     },
     {
-      "instanceId": "widget_bb18bad9-03dc-4f36-b7f2-3eb707ce2187",
-      "widgetId": "controlplane-cipher",
-      "name": "Controlplane-cipher Widget",
+      "instanceId": "widget_e1d53b6f-8cd4-4b67-a022-134a9180b751",
+      "widgetId": "codeweb-hero-orbit",
+      "name": "Codeweb-hero-orbit Widget",
       "position": {
         "x": 0,
         "y": 0
       },
       "size": {
         "width": 800,
-        "height": 330
+        "height": 360
       },
-      "config": {
-        "layoutType": "hero",
-        "accentColor": "#00A7D1"
-      },
+      "config": {},
       "locked": false,
       "visible": true,
       "zIndex": 6
     },
     {
-      "instanceId": "widget_4302e7d8-a428-47ff-ad42-3363530638a7",
-      "widgetId": "header",
-      "name": "Header Widget",
+      "instanceId": "widget_3411fba9-6b5f-4ec8-8cde-35421cd37983",
+      "widgetId": "codeweb-social-badge",
+      "name": "Codeweb-social-badge Widget",
       "position": {
         "x": 0,
-        "y": 1162
+        "y": 1360
       },
       "size": {
         "width": 800,
-        "height": 90
+        "height": 48
       },
       "config": {
-        "animationType": "slide-right",
-        "animationPreviewKey": 1
+        "platforms": [
+          "github",
+          "gmail",
+          "portfolio"
+        ]
       },
       "locked": false,
       "visible": true,
       "zIndex": 7
     },
     {
-      "instanceId": "widget_13e49bd2-cbc4-408b-b346-08b774262af0",
-      "widgetId": "terminal-info",
-      "name": "Terminal-info Widget",
+      "instanceId": "widget_82214e00-4048-460a-a01a-23d4b3d0ca18",
+      "widgetId": "surveillance-loadout",
+      "name": "Surveillance-loadout Widget",
       "position": {
-        "x": 296,
-        "y": 1260
+        "x": 0,
+        "y": 1144
       },
       "size": {
-        "width": 504,
-        "height": 280
+        "width": 780,
+        "height": 200
       },
       "config": {
-        "animationType": "slide-left",
-        "animationPreviewKey": 1,
-        "showLocation": false,
-        "showStatus": false,
-        "showTimezone": false,
-        "showAchievements": true,
-        "showHighlights": true,
-        "showEmail": true
+        "accentColor": "#55ffff",
+        "customTitle": "Daily Loadout"
       },
       "locked": false,
       "visible": true,
-      "zIndex": 8
+      "zIndex": 7
     }
   ],
   "globalStyles": {
@@ -164,7 +158,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796142281828_87k16",
-    "updatedAt": "2026-12-01T16:24:45.479Z"
+    "revision": "rev_1796142741252_98ivv",
+    "updatedAt": "2026-12-01T16:32:24.299Z"
   }
 }
