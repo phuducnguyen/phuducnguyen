@@ -13,7 +13,7 @@
         "height": 220
       },
       "config": {},
-      "locked": false,
+      "locked": true,
       "visible": true,
       "zIndex": 2,
       "instanceId": "widget_1796141813752_1"
@@ -38,7 +38,7 @@
         "secondaryColor": "#39c5cf",
         "borderColor": "#30363d"
       },
-      "locked": false,
+      "locked": true,
       "visible": true,
       "zIndex": 3
     },
@@ -62,7 +62,7 @@
         "secondaryColor": "#39c5cf",
         "borderColor": "#30363d"
       },
-      "locked": false,
+      "locked": true,
       "visible": true,
       "zIndex": 4
     },
@@ -79,7 +79,7 @@
         "height": 250
       },
       "config": {},
-      "locked": false,
+      "locked": true,
       "visible": true,
       "zIndex": 5
     },
@@ -96,7 +96,7 @@
         "height": 360
       },
       "config": {},
-      "locked": false,
+      "locked": true,
       "visible": true,
       "zIndex": 6
     },
@@ -119,7 +119,7 @@
           "portfolio"
         ]
       },
-      "locked": false,
+      "locked": true,
       "visible": true,
       "zIndex": 7
     },
@@ -139,7 +139,7 @@
         "accentColor": "#55ffff",
         "customTitle": "Daily Loadout"
       },
-      "locked": false,
+      "locked": true,
       "visible": true,
       "zIndex": 7
     }
@@ -158,7 +158,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796142769368_4pt2y",
-    "updatedAt": "2026-12-01T16:32:56.084Z"
+    "revision": "rev_1796142915567_i0guq",
+    "updatedAt": "2026-12-01T16:35:19.127Z"
   }
 }
