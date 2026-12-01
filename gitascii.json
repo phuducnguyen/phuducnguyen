@@ -23,8 +23,8 @@
       "widgetId": "premium-ascii-dev-score",
       "name": "Premium-ascii-dev-score Widget",
       "position": {
-        "x": 0,
-        "y": 612
+        "x": 10,
+        "y": 619
       },
       "size": {
         "width": 400,
@@ -47,8 +47,8 @@
       "widgetId": "premium-ascii-insights",
       "name": "Premium-ascii-insights Widget",
       "position": {
-        "x": 376,
-        "y": 612
+        "x": 390,
+        "y": 604
       },
       "size": {
         "width": 400,
@@ -128,7 +128,7 @@
       "widgetId": "surveillance-loadout",
       "name": "Surveillance-loadout Widget",
       "position": {
-        "x": 0,
+        "x": 10,
         "y": 1144
       },
       "size": {
@@ -158,7 +158,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796142741252_98ivv",
-    "updatedAt": "2026-12-01T16:32:24.299Z"
+    "revision": "rev_1796142769368_4pt2y",
+    "updatedAt": "2026-12-01T16:32:56.084Z"
   }
 }
